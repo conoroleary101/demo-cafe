@@ -30,3 +30,7 @@ section {
   border-bottom: 1px dashed #ccc;
   padding: 0.5rem 0;
 }
+
+iframe {
+  width: 100%;
+}
